@@ -1,4 +1,4 @@
-const ADMIN_EMAIL = "luxemelora@gmail.com";
+const ADMIN_EMAIL = "neurixdigitalsolution@gmail.com";
 const GATEWAY_URL =
   "https://connector-gateway.lovable.dev/google_mail/gmail/v1/users/me/messages/send";
 
