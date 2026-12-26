@@ -3,7 +3,7 @@ import { useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { MeloraNav } from "@/components/melora/MeloraNav";
 
-const OWNER_EMAIL = "luxemelora@gmail.com";
+const OWNER_EMAIL = "neurixdigitalsolution@gmail.com";
 
 export const Route = createFileRoute("/auth")({
   head: () => ({
